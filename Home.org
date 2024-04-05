@@ -1,0 +1,51 @@
+* Rock Paper Scissors
+
+#+END_QUOTE
+*Submitted by:* *Joshua Capilastique & Ginmer Estrella*
+
+#+END_QUOTE
+*Contact Information:* *1063-21@itmlyceumalabang.onmicrosoft.com
+                        / 2072-22@itmlyceumalabang.onmicrosoft.com*
+#+END_QUOTE
+
+#+END_QUOTE
+ *Date: 4/5/2024*
+
+#+END_QUOTE
+* Introduction
+The Rock Paper Scissors (RPS) system is a simple and widely recognized game that involves making hand gestures to represent different objects. It is typically played by two individuals using only their hands, without the need for any tools or equipment. The RPS system is popular worldwide, played by children and adults alike, and often used to settle disputes, make decisions, or simply for entertainment purposes.
+
+#+END_QUOTE
+* Current process analysis
+*Strategy and Psychology:* While RPS may seem like a game of chance, there is an element of strategy and psychology involved. Skilled players can analyze their opponent's patterns and tendencies to gain an advantage.
+
+*Simple Gameplay:* RPS is easy to understand and play. It involves two or more players simultaneously forming their hands into the shape of rock (a fist), paper (palm facing downward), or scissors (two fingers extended) based on a verbal countdown. The rules are straightforward: rock smashes scissors, paper covers rock, and scissors cut paper.
+
+#+END_QUOTE
+* Proposed improvement
+•Entering name for players.
+
+•Implement a dynamic decision-making algorithm for the computer opponent.
+
+•Introduce additional gameplay elements to enhance variety and strategic depth (Best of 3).
+
+#+END_QUOTE
+* Benefits & impact
+Rock, Paper, Scissors is a fun game that may also be used to educate decision-making skills, probability, and fair play, developing social interaction and cultural relevance around the world. Furthermore, its simplicity and adaptability make it a practical and accessible method of stress release and friendly competition in a variety of settings.
+
+#+END_QUOTE
+* Project plan & timeline
+Research and Conceptualization (Day 1) Research existing RPS games. Define game mechanics and rules. Design the user interface and experience. Game Development (Day 2-4) Create wireframes and mockups of the game interface. Create game logic and algorithms for RPS gameplay. Design and implement the single-player mode. Combine images and animations to create a visually pleasing experience. Testing and Quality Assurance (Day 5) Conduct internal testing to identify and fix bugs. Gather feedback from beta testers to make improvements. Ensure cross-platform compatibility and performance optimization.
+
+#+END_QUOTE
+* Evaluation & risk ASSESSMENT
+Game Mechanics Evaluation Randomness: RPS is essentially a game of chance. Each participant makes their own decision (rock, paper, or scissors), and no pick has an inherent advantage. While RPS is primarily luck-based, there may be some strategy involved, such as forecasting opponent trends or exploiting patterns. Fairness: The game is deemed fair because all players have an equal chance of winning, losing, or drawing. Education: RPS is frequently used as a straightforward teaching tool for subjects such as probability, decision-making, and game theory. Entertainment: The game provides both amusement and social engagement, encouraging camaraderie and friendly competition.
+
+#+END_QUOTE
+* Conclusion
+In conclusion, Rock Paper Scissors is more than just a simple game of chance, it's a microcosm of human decision-making, strategy, and psychology. Its enduring popularity speaks to its timeless appeal and its ability to entertain and challenge players of all ages. Rock Paper Scissors is a game that highlights the unpredictable nature of human behavior, requiring players to anticipate their opponents' moves and consider psychological tactics. The game creates a dynamic and unpredictable playing field, making each round a thrilling battle of wits.
+
+
+
+
+
